@@ -1,0 +1,31 @@
+# 键："0".."11" 12 个按钮 | "A".."D" 滚轮按下 | "A+"/"A-" 滚轮正转/反转
+# 值：用 ">" 依次连接的按键，前面的按住不放，最后一个点击。
+#   名字用 enigo 的 Key / Button 变体名，区分大小写（如 ctrl / Shift / Tab / F9 / ScrollUp / Middle），
+#   单字符直接输入该字符。未列出的键不绑定。
+
+"0" = "Backspace"
+"1" = "p"
+"2" = "b"
+"3" = "g"
+"4" = "m"
+"5" = "l"
+"6" = "w"
+"7" = "j"
+"8" = "Tab"
+"9" = "i"
+"10" = "ctrl>y"
+"11" = "ctrl>z"
+
+"A" = "ctrl>Shift>t"
+"B" = "ctrl>Shift>Alt>0"
+"C" = "ctrl>0"
+"D" = "Alt>0"
+
+"A+" = "["
+"A-" = "]"
+"B+" = "ctrl>["
+"B-" = "ctrl>]"
+"C+" = "ScrollDown"
+"C-" = "ScrollUp"
+"D+" = "Shift>ScrollDown"
+"D-" = "Shift>ScrollUp"
